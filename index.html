@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIRE OR DIE V30</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="topHUD">
+        <div class="hudBox">❤️ HP <span id="hp">100</span></div>
+        <div class="hudBox">💙 Mana <span id="mana">100</span></div>
+        <div class="hudBox">⭐ Level <span id="level">1</span></div>
+        <div class="hudBox">🪙 Coins <span id="coins">0</span></div>
+        <div class="hudBox">💎 Gems <span id="gems">0</span></div>
+    </div>
+    <canvas id="gameCanvas" width="1280" height="720"></canvas>
+    <div id="message">HIRE OR DIE V30</div>
+    <div id="menuOverlay" class="overlay">
+        <div class="overlayBox">
+            <h1>🧟 HIRE OR DIE V30</h1>
+            <input id="playerNameInput" type="text" placeholder="Name" maxlength="20">
+            <button onclick="startGame()">START</button>
+        </div>
+    </div>
+    <div id="gameoverOverlay" class="overlay hidden">
+        <div class="overlayBox"><h1>☠ GAME OVER</h1><button onclick="location.reload()">RETRY</button></div>
+    </div>
+    <div id="victoryOverlay" class="overlay hidden">
+        <div class="overlayBox"><h1>🏆 VICTORY!</h1><button onclick="location.reload()">PLAY AGAIN</button></div>
+    </div>
+    <div id="storyPanel"><h2 id="storyTitle">Chapter 1</h2><p id="storyText">Welcome</p></div>
+    <div id="questionPanel"><h2 id="questionTitle">CODE CHALLENGE</h2><p id="questionText">Question</p><button id="answer1"></button><button id="answer2"></button><button id="answer3"></button><button id="answer4"></button></div>
+    <script src="src/data/questions.js"></script>
+    <script src="src/data/levels.js"></script>
+    <script src="src/data/maps.js"></script>
+    <script src="src/data/bosses.js"></script>
+    <script src="src/data/content.js"></script>
+    <script src="src/core/engine.js"></script>
+    <script src="src/game/level.js"></script>
+    <script src="src/game/question.js"></script>
+    <script src="src/game/boss-fight.js"></script>
+    <script src="src/systems/save.js"></script>
+    <script src="src/ui/menu.js"></script>
+</body>
+</html>
